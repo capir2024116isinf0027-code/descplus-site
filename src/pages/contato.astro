@@ -10,6 +10,13 @@ import { empresa } from '../data/empresa.js';
 >
 	<section class="secao">
 		<div class="container">
+		<div class="imagem-fachada">
+    <img
+        src="/images/fachada.jpg"
+        alt="Fachada da nossa empresa"
+        class="foto-fachada"
+    />
+</div>
 			<div class="cabecalho-secao">
 				<h1>Fale Conosco</h1>
 				<p>Deseja construir uma solução de software sob medida para o seu negócio? Entre em contato com a {empresa.nome}!</p>
@@ -37,6 +44,22 @@ import { empresa } from '../data/empresa.js';
 </LayoutBase>
 
 <style>
+.imagem-fachada {
+    width: 100%;
+    margin-bottom: 2rem;
+}
+
+.foto-fachada {
+    width: 100%;
+    height: auto;
+    object-fit: contain;
+
+    border: 3px solid #cc0808d2;
+    border-radius: 12px;
+
+    display: block;
+    box-sizing: border-box;
+}
 	.cabecalho-secao {
 		margin-bottom: 3rem;
 	}
